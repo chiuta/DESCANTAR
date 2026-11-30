@@ -6,7 +6,7 @@ Adivinhação romena com feijões (41 feijões) e benzeduras tradicionais, inter
 
 **[Abrir a aplicação →](https://descantar.chiuta.ro/)**
 
-_Versão: 1.4.3 · Última atualização: 2026-11-19_
+_Versão: 1.4.4 · Última atualização: 2026-11-29_
 
 | 1 | 2 | 3 |
 |---|---|---|
