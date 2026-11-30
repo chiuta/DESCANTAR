@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.4 — 2026-11-30
+
+fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
+
 ## 1.4.3 — 2026-11-19
 
 - Cu valori corupte în stocarea browserului (de exemplu `null` sau `[]` la cheia limbii), aplicația nu mai cade la pornire: indicele limbii se validează ca număr întreg, iar citirea din stocare întoarce valoarea implicită când tipul valorii citite nu se potrivește (constatat de bateria adversarială din 19 noiembrie 2026)

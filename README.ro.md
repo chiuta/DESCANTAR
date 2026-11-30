@@ -6,7 +6,7 @@ Dat în bobi (41 de boabe) și descântece tradiționale românești, cu interfa
 
 **[Deschide aplicația →](https://descantar.chiuta.ro/)**
 
-_Versiune: 1.4.3 · Ultima actualizare: 2026-11-19_
+_Versiune: 1.4.4 · Ultima actualizare: 2026-11-30_
 
 | 1 | 2 | 3 |
 |---|---|---|

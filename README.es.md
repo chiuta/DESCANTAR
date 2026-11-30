@@ -6,7 +6,7 @@ Adivinación rumana con frijoles (41 frijoles) y ensalmos tradicionales, interfa
 
 **[Abrir la aplicación →](https://descantar.chiuta.ro/)**
 
-_Versión: 1.4.3 · Última actualización: 2026-11-19_
+_Versión: 1.4.4 · Última actualización: 2026-11-30_
 
 | 1 | 2 | 3 |
 |---|---|---|
