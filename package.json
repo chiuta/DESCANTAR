@@ -2,7 +2,7 @@
   "name": "descantar",
   "version": "1.4.3",
   "description": "DESC\u00c2NTAR \u2014 bean divination (41 beans, 3x3 method, Oltenian variant) and traditional charms, 8-language interface, offline.",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "private": true,
   "scripts": {
     "test": "node tests/app.test.mjs && node tests/descx.test.mjs"
