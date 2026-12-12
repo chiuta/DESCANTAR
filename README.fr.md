@@ -6,7 +6,7 @@ Divination romaine aux haricots (41 haricots) et incantations traditionnelles, i
 
 **[Ouvrir l’application →](https://descantar.chiuta.ro/)**
 
-_Version: 1.4.4 · Dernière mise à jour: 2026-11-30_
+_Version: 1.4.5 · Dernière mise à jour: 2026-12-13_
 
 | 1 | 2 | 3 |
 |---|---|---|

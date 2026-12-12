@@ -6,7 +6,7 @@ Rumänisches Bohnenorakel (41 Bohnen) und traditionelle Sprüche, Oberfläche in
 
 **[App öffnen →](https://descantar.chiuta.ro/)**
 
-_Version: 1.4.4 · Letzte Aktualisierung: 2026-11-30_
+_Version: 1.4.5 · Letzte Aktualisierung: 2026-12-13_
 
 | 1 | 2 | 3 |
 |---|---|---|
