@@ -1,7 +1,7 @@
 {
   "name": "descantar",
   "version": "1.4.3",
-  "description": "DESC\u00c2NTAR \u2014 bean divination (41 beans, 3x3 method, Oltenian variant) and traditional charms, 8-language interface, offline.",
+  "description": "DESC\u00c2NTAR \u2014 bean divination (41 beans, 3x3 method, Oltenian variant) and charms in a traditional spirit (composed by the author), 8-language interface, offline.",
   "license": "Apache-2.0",
   "private": true,
   "scripts": {

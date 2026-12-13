@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-Dat în bobi (41 de boabe) și descântece tradiționale românești, cu interfață în 8 limbi, într-un singur fișier offline.
+Dat în bobi (41 de boabe) și descântece în spirit tradițional românesc (compuse de autor), cu interfață în 8 limbi, într-un singur fișier offline.
 
 **[Deschide aplicația →](https://descantar.chiuta.ro/)**
 
@@ -16,7 +16,7 @@ _Versiune: 1.4.5 · Ultima actualizare: 2026-12-13_
 
 - Trei metode: „ca la carte” 3×3 (implicită), varianta oltenească cu semnele ei și o metodă simplă cu trei grămezi.
 - Citire pe Cap / Inimă / Picioare, semne impar–par, scor DA/NU și rezultat copiabil; istoric al citirilor.
-- 12 descântece tradiționale, faza lunii, contor de recitări, generator de descântece și un ghid copiabil.
+- 12 descântece compuse de autor în spirit tradițional (nu folclor cules), faza lunii, contor de recitări, generator de descântece și un ghid copiabil.
 
 ## Utilizare
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## Neversionat — 2026-12-13 (remedieri P0)
+
+- Corectată eticheta: descântecele sunt compuse de autor, nu «tradiționale» culese (meta descriere, JSON-LD, app.json, package.json, README în 8 limbi, nota din aplicație în 8 limbi).
+- Disclaimer vizibil în fila Descântece (8 limbi): compuse, nu vindecă, medic, 112.
+
 ## 1.4.5 — 2026-12-13
 
 - Reparat: scriptul principal era blocat de propriul CSP (hash SHA-256 rămas în urmă după relicențierea Apache-2.0), iar aplicația nu mai pornea; hash-ul a fost recalculat.

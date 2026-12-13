@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
-Rumänisches Bohnenorakel (41 Bohnen) und traditionelle Sprüche, Oberfläche in 8 Sprachen, in einer einzigen Offline-Datei.
+Rumänisches Bohnenorakel (41 Bohnen) und Sprüche im traditionellen Geist (vom Autor verfasst), Oberfläche in 8 Sprachen, in einer einzigen Offline-Datei.
 
 **[App öffnen →](https://descantar.chiuta.ro/)**
 
@@ -16,7 +16,7 @@ _Version: 1.4.5 · Letzte Aktualisierung: 2026-12-13_
 
 - Drei Methoden: „traditionell“ 3×3 (Standard), die oltenische Variante mit ihren Zeichen und eine einfache Drei-Haufen-Methode.
 - Deutung nach Kopf / Herz / Füße, ungerade–gerade Zeichen, JA/NEIN-Bilanz und kopierbares Ergebnis; Verlauf der Legungen.
-- 12 traditionelle Sprüche, Mondphase, Rezitationszähler, Spruchgenerator und kopierbare Anleitung.
+- 12 vom Autor im traditionellen Geist verfasste Sprüche (keine gesammelte Volkskunde), Mondphase, Rezitationszähler, Spruchgenerator und kopierbare Anleitung.
 
 ## Nutzung
 

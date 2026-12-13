@@ -2,7 +2,7 @@
 
 **English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-Romanian folk bean divination (41 beans) and traditional charms, with an 8-language interface, in a single offline file.
+Romanian folk bean divination (41 beans) and charms in a traditional spirit (composed by the author), with an 8-language interface, in a single offline file.
 
 **[Open the app →](https://descantar.chiuta.ro/)**
 
@@ -16,7 +16,7 @@ _Version: 1.4.5 · Last updated: 2026-12-13_
 
 - Three methods: “by the book” 3×3 (default), the Oltenian variant with its special signs, and a simple three-pile method.
 - Reading by head / heart / feet, odd–even signs, a YES/NO tally and a copyable result; history of past readings.
-- 12 traditional charms, moon phase, recitation counter, charm generator and a copyable guide.
+- 12 charms composed by the author in a traditional spirit (not collected folklore), moon phase, recitation counter, charm generator and a copyable guide.
 
 ## Usage
 

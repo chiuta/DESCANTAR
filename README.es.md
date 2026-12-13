@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-Adivinación rumana con frijoles (41 frijoles) y ensalmos tradicionales, interfaz en 8 idiomas, en un único archivo sin conexión.
+Adivinación rumana con frijoles (41 frijoles) y ensalmos de espíritu tradicional (compuestos por el autor), interfaz en 8 idiomas, en un único archivo sin conexión.
 
 **[Abrir la aplicación →](https://descantar.chiuta.ro/)**
 
@@ -16,7 +16,7 @@ _Versión: 1.4.5 · Última actualización: 2026-12-13_
 
 - Tres métodos: «tradicional» 3×3 (predeterminado), la variante de Oltenia con sus signos y un método sencillo de tres montones.
 - Lectura Cabeza / Corazón / Pies, signos impar–par, balance SÍ/NO y resultado copiable; historial de lecturas.
-- 12 ensalmos tradicionales, fase lunar, contador de recitaciones, generador y guía copiable.
+- 12 ensalmos compuestos por el autor con espíritu tradicional (no folclore recopilado), fase lunar, contador de recitaciones, generador y guía copiable.
 
 ## Uso
 

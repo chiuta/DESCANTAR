@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
 
-Román babavetés (41 bab) és hagyományos ráolvasások, 8 nyelvű felülettel, egyetlen offline fájlban.
+Román babavetés (41 bab) és hagyományos szellemű ráolvasások (a szerző írta), 8 nyelvű felülettel, egyetlen offline fájlban.
 
 **[Alkalmazás megnyitása →](https://descantar.chiuta.ro/)**
 
@@ -16,7 +16,7 @@ _Verzió: 1.4.5 · Utolsó frissítés: 2026-12-13_
 
 - Három módszer: „hagyományos” 3×3 (alapértelmezett), az olténiai változat saját jeleivel és egy egyszerű háromkupacos módszer.
 - Fej / Szív / Lábak szerinti olvasat, páratlan–páros jelek, IGEN/NEM mérleg és másolható eredmény; az olvasatok előzményei.
-- 12 hagyományos ráolvasás, holdfázis, mondásszámláló, ráolvasás-generátor és másolható útmutató.
+- 12, a szerző által hagyományos szellemben írt ráolvasás (nem gyűjtött folklór), holdfázis, mondásszámláló, ráolvasás-generátor és másolható útmutató.
 
 ## Használat
 

@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · **Français** · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-Divination romaine aux haricots (41 haricots) et incantations traditionnelles, interface en 8 langues, dans un seul fichier hors ligne.
+Divination romaine aux haricots (41 haricots) et incantations d'esprit traditionnel (composées par l'auteur), interface en 8 langues, dans un seul fichier hors ligne.
 
 **[Ouvrir l’application →](https://descantar.chiuta.ro/)**
 
@@ -16,7 +16,7 @@ _Version: 1.4.5 · Dernière mise à jour: 2026-12-13_
 
 - Trois méthodes : « version traditionnelle » 3×3 (par défaut), la variante d’Olténie avec ses signes, et une méthode simple à trois tas.
 - Lecture Tête / Cœur / Pieds, signes impair–pair, bilan OUI/NON et résultat copiable ; historique des tirages.
-- 12 incantations traditionnelles, phase de la lune, compteur de récitations, générateur et guide copiable.
+- 12 incantations composées par l'auteur dans un esprit traditionnel (pas du folklore collecté), phase de la lune, compteur de récitations, générateur et guide copiable.
 
 ## Utilisation
 

@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Português** · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-Adivinhação romena com feijões (41 feijões) e benzeduras tradicionais, interface em 8 línguas, num único ficheiro offline.
+Adivinhação romena com feijões (41 feijões) e benzeduras de espírito tradicional (compostas pelo autor), interface em 8 línguas, num único ficheiro offline.
 
 **[Abrir a aplicação →](https://descantar.chiuta.ro/)**
 
@@ -16,7 +16,7 @@ _Versão: 1.4.5 · Última atualização: 2026-12-13_
 
 - Três métodos: «tradicional» 3×3 (predefinido), a variante da Oltênia com os seus sinais e um método simples de três montes.
 - Leitura Cabeça / Coração / Pés, sinais ímpar–par, balanço SIM/NÃO e resultado copiável; histórico das leituras.
-- 12 benzeduras tradicionais, fase da lua, contador de recitações, gerador e guia copiável.
+- 12 benzeduras compostas pelo autor em espírito tradicional (não folclore recolhido), fase da lua, contador de recitações, gerador e guia copiável.
 
 ## Utilização
 

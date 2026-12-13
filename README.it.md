@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · **Italiano** · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-Divinazione rumena con i fagioli (41 fagioli) e incantesimi tradizionali, interfaccia in 8 lingue, in un unico file offline.
+Divinazione rumena con i fagioli (41 fagioli) e incantesimi in spirito tradizionale (composti dall'autore), interfaccia in 8 lingue, in un unico file offline.
 
 **[Apri l’app →](https://descantar.chiuta.ro/)**
 
@@ -16,7 +16,7 @@ _Versione: 1.4.5 · Ultimo aggiornamento: 2026-12-13_
 
 - Tre metodi: «tradizionale» 3×3 (predefinito), la variante dell’Oltenia con i suoi segni e un semplice metodo a tre mucchi.
 - Lettura Testa / Cuore / Piedi, segni dispari–pari, bilancio SÌ/NO e risultato copiabile; cronologia delle letture.
-- 12 incantesimi tradizionali, fase lunare, contatore di recite, generatore e guida copiabile.
+- 12 incantesimi composti dall'autore in spirito tradizionale (non folclore raccolto), fase lunare, contatore di recite, generatore e guida copiabile.
 
 ## Utilizzo
 

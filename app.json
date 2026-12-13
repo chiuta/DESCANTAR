@@ -4,7 +4,7 @@
   "name": "DESCÂNTAR — bobi și descântece",
   "version": "1.4.5",
   "updated": "2026-12-13",
-  "description": "DESCÂNTAR — dat în bobi (41 de boabe, metoda 3×3, varianta oltenească) și descântece tradiționale, în 8 limbi. Un singur fișier, offline.",
+  "description": "DESCÂNTAR — dat în bobi (41 de boabe, metoda 3×3, varianta oltenească) și descântece în spirit tradițional (compuse de autor), în 8 limbi. Un singur fișier, offline.",
   "egress": [],
   "permissions": [
     "clipboard",
@@ -15,8 +15,8 @@
   "storageKeys": [
     "descantar_"
   ],
-  "sizeBytes": 580536,
-  "sha256": "d8cdd490bccce81598f6d8864dabc951f82f4e685073d282b4a23037f152d3ec",
+  "sizeBytes": 583925,
+  "sha256": "c593f01754a5b436775cf3c563c56983d9866113d4cae19c4e6aa13f64f3d660",
   "csp": {
     "present": true,
     "directives": {
