@@ -1,5 +1,11 @@
 # Changelog
 
+## Neversionat — 2026-12-13
+
+- Istoric: export în .json și confirmare înainte de ștergerea întregului istoric (8 limbi)
+- Accesibilitate: navigarea are etichetă, iar fila activă este marcată cu aria-current
+- Teste: aria-current, butoane ascunse la istoric gol, paritate i18n
+
 ## 1.4.5 — 2026-12-13
 
 - Reparat: scriptul principal era blocat de propriul CSP (hash SHA-256 rămas în urmă după relicențierea Apache-2.0), iar aplicația nu mai pornea; hash-ul a fost recalculat.

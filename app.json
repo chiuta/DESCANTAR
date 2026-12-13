@@ -15,8 +15,8 @@
   "storageKeys": [
     "descantar_"
   ],
-  "sizeBytes": 580536,
-  "sha256": "d8cdd490bccce81598f6d8864dabc951f82f4e685073d282b4a23037f152d3ec",
+  "sizeBytes": 581960,
+  "sha256": "290f6c48951b7a2e4a93d0ca54c13d844234d18da83acdf8fc88cf4d60220d5c",
   "csp": {
     "present": true,
     "directives": {
@@ -33,7 +33,7 @@
     "connect": "'none'"
   },
   "features": {
-    "export": false,
+    "export": true,
     "import": false,
     "i18n": [
       "ro",
@@ -61,7 +61,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",

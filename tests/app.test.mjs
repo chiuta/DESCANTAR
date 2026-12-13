@@ -67,6 +67,14 @@ async function open(w = 1100) {
   check("360 px: fără defilare orizontală a paginii", await p.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
   await ctx.close();
 }
+{ // [improve-2026-12] aria-current pe fila activă; export istoric ascuns când e gol; chei i18n noi cu 8 limbi
+  const {ctx, p} = await open();
+  await p.click('nav button[data-tab="hist"]');
+  check("fila activă are aria-current=page", await p.evaluate(() => document.querySelector('nav button[data-tab="hist"]').getAttribute("aria-current") === "page" && !document.querySelector('nav button[data-tab="bobi"]').hasAttribute("aria-current")));
+  check("istoric gol: butoanele Exportă/Șterge ascunse", await p.evaluate(() => getComputedStyle(document.getElementById("hexport")).display === "none" && getComputedStyle(document.getElementById("hclear")).display === "none"));
+  for (const k of ["h_export", "h_confirm"]) { const m = html.match(new RegExp("D\\('" + k + "'((?:,'[^']*'){8})\\)")); const n = m ? (m[1].match(/,'/g) || []).length : 0; check("i18n " + k + ": cheie + 8 limbi", n === 8, n); }
+  await ctx.close();
+}
 check("fără cereri de rețea externă la pornire (blocate)", net.filter((u) => !/^data:|^blob:/.test(u)).length === 0 || false, net.slice(0, 5));
 check("fără erori JS / de consolă", errs.length === 0, errs.slice(0, 5));
 await b.close();
