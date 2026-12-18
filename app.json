@@ -15,8 +15,8 @@
   "storageKeys": [
     "descantar_"
   ],
-  "sizeBytes": 613516,
-  "sha256": "b918aaa5de274c3a42d57eb70a2bf8e94fca6973cf58718b759993b58dca576e",
+  "sizeBytes": 615117,
+  "sha256": "145f531c2ec3ca867b81bb20d094645a8e28a5fe6dbcf2959875cd6d9d670ba6",
   "csp": {
     "present": true,
     "directives": {
