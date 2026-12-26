@@ -6,7 +6,7 @@ Romanian folk bean divination (41 beans) and charms in a traditional spirit (com
 
 **[Open the app →](https://descantar.chiuta.ro/)**
 
-_Version: 1.4.5 · Last updated: 2026-12-13_
+_Version: 1.5.0 · Last updated: 2026-12-26_
 
 | 1 | 2 | 3 |
 |---|---|---|

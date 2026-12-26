@@ -2,12 +2,13 @@
   "schema": 1,
   "slug": "descantar",
   "name": "DESCÂNTAR — bobi și descântece",
-  "version": "1.4.5",
-  "updated": "2026-12-13",
+  "version": "1.5.0",
+  "updated": "2026-12-26",
   "description": "DESCÂNTAR — dat în bobi (41 de boabe, metoda 3×3, varianta oltenească) și descântece în spirit tradițional (compuse de autor), în 8 limbi. Un singur fișier, offline.",
   "egress": [],
   "permissions": [
     "clipboard",
+    "serviceWorker",
     "localStorage",
     "Web Crypto",
     "WebGL"
@@ -15,19 +16,21 @@
   "storageKeys": [
     "descantar_"
   ],
-  "sizeBytes": 615117,
-  "sha256": "145f531c2ec3ca867b81bb20d094645a8e28a5fe6dbcf2959875cd6d9d670ba6",
+  "sizeBytes": 621050,
+  "sha256": "1ffab95e65cc863d8605b332035fdc95f0ebe700f5a4155a6837cc86a155b035",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
       "style-src": "'unsafe-inline'",
-      "script-src": "sha256×5",
-      "img-src": "data:",
+      "script-src": "sha256×7",
+      "img-src": "'self' data:",
       "connect-src": "'none'",
       "base-uri": "'none'",
       "form-action": "'none'",
-      "upgrade-insecure-requests": "''"
+      "upgrade-insecure-requests": "''",
+      "manifest-src": "'self'",
+      "worker-src": "'self'"
     },
     "scriptInline": "hash",
     "connect": "'none'"
@@ -46,8 +49,8 @@
       "de"
     ],
     "pwa": {
-      "manifest": false,
-      "serviceWorker": false
+      "manifest": true,
+      "serviceWorker": true
     },
     "modules": [
       "core",
