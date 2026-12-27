@@ -6,7 +6,7 @@ Dat în bobi (41 de boabe) și descântece în spirit tradițional românesc (co
 
 **[Deschide aplicația →](https://descantar.chiuta.ro/)**
 
-_Versiune: 1.5.0 · Ultima actualizare: 2026-12-26_
+_Versiune: 1.5.1 · Ultima actualizare: 2026-12-27_
 
 | 1 | 2 | 3 |
 |---|---|---|

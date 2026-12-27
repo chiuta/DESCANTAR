@@ -6,7 +6,7 @@ Divinazione rumena con i fagioli (41 fagioli) e incantesimi in spirito tradizion
 
 **[Apri l’app →](https://descantar.chiuta.ro/)**
 
-_Versione: 1.5.0 · Ultimo aggiornamento: 2026-12-26_
+_Versione: 1.5.1 · Ultimo aggiornamento: 2026-12-27_
 
 | 1 | 2 | 3 |
 |---|---|---|

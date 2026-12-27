@@ -6,7 +6,7 @@ Román babavetés (41 bab) és hagyományos szellemű ráolvasások (a szerző �
 
 **[Alkalmazás megnyitása →](https://descantar.chiuta.ro/)**
 
-_Verzió: 1.5.0 · Utolsó frissítés: 2026-12-26_
+_Verzió: 1.5.1 · Utolsó frissítés: 2026-12-27_
 
 | 1 | 2 | 3 |
 |---|---|---|
